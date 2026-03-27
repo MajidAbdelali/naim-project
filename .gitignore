@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output (keep analytics.bundle.js as it's needed for deployment)
+# Note: js/analytics.bundle.js is intentionally NOT ignored as it's required for the site to work
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
